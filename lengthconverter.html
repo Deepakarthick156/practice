@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Length Converter</title>
+</head>
+<body>
+    <p>Convert Celsius to Farenheit</p>
+    <div>
+        <input type="text" id="input" placeholder="enter Celsius">
+    </div>
+    <div>
+        <button  onclick="convert()">convert</button>
+    </div>
+    <div id="result">
+        
+    </div>
+    <script>
+        function convert(){
+            let cval=Number(document.getElementById("input").value)
+            let fval=(cval*1.8)+32
+            let result=document.getElementById("result")
+            result.innerHTML=fval.toFixed(1)
+        }
+    </script>
+</body>
+</html>
